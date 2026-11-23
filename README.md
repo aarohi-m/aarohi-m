@@ -10,7 +10,7 @@ I'm [**Aarohi**](https://www.linkedin.com/in/), a software engineer, student, cr
   CS Student [@AKTU](https:/aktu/.in/) (3rd year).
   Building web services, demos, and hackathon projects.
 - Toolbox Languages:
-  Go, Java, Rust
+  Go, Java, Rust, Swift, Python, Scala
 - Focus:
   Lightweight web apps, backend services, and high-performance tools.
 
