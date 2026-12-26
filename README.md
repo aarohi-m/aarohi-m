@@ -18,6 +18,6 @@ When I am not *programming*, you can find me Gaming, 3D modeling, drawing pixel 
 
 #### Follow my github and linkedin (^_−)−☆
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aarohi-m&label=Profile%20views&color=0e75b6&style=flat" alt="" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=GetUpJawani&label=Profile%20views&color=0e75b6&style=flat" alt="" /> </p>
 
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://linkedin.com/in/)
